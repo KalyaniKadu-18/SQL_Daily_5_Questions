@@ -1,0 +1,13 @@
+# VS Code settings
+.vscode/settings.json
+
+# Alternatively, ignore all VS Code settings
+.vscode/
+
+# SQL temporary files
+*.log
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store
